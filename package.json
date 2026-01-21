@@ -1,0 +1,17 @@
+{
+  "name": "navan-iflow-trigger",
+  "version": "1.0.0",
+  "description": "Simple web application to trigger SAP CPI iFlow with dynamic parameters",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "keywords": [
+    "sap",
+    "cpi",
+    "iflow",
+    "trigger"
+  ],
+  "author": "",
+  "license": "MIT"
+}
